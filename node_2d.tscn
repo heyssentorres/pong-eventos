@@ -1,3 +1,22 @@
 [gd_scene format=3 uid="uid://bykv6e0i2yjdu"]
 
+[ext_resource type="Script" uid="uid://rvm4dg561284" path="res://Paleta.cs" id="1_wtcfe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5h11f"]
+size = Vector2(20, 100)
+
 [node name="Node2D" type="Node2D" unique_id=1044937634]
+
+[node name="Paleta" type="CharacterBody2D" parent="." unique_id=1980689951]
+position = Vector2(40, 324)
+script = ExtResource("1_wtcfe")
+
+[node name="ColorRect" type="ColorRect" parent="Paleta" unique_id=122457989]
+offset_left = -10.0
+offset_top = -50.0
+offset_right = 10.0
+offset_bottom = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Paleta" unique_id=1998986458]
+position = Vector2(10, 50)
+shape = SubResource("RectangleShape2D_5h11f")
