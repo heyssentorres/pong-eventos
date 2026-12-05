@@ -18,5 +18,4 @@ offset_right = 10.0
 offset_bottom = 50.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Paleta" unique_id=1998986458]
-position = Vector2(10, 50)
 shape = SubResource("RectangleShape2D_5h11f")
